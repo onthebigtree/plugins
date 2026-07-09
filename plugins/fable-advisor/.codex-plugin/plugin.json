@@ -1,0 +1,37 @@
+{
+  "name": "fable-advisor",
+  "version": "0.1.0",
+  "description": "Consult Fable 5 from Codex as a read-only planning or review advisor before complex execution.",
+  "author": {
+    "name": "onthebigtree",
+    "url": "https://github.com/onthebigtree"
+  },
+  "homepage": "https://github.com/onthebigtree/codex-fable-advisor",
+  "repository": "https://github.com/onthebigtree/codex-fable-advisor",
+  "license": "MIT",
+  "keywords": [
+    "fable",
+    "claude-code",
+    "planning",
+    "review",
+    "codex",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Fable Advisor",
+    "shortDescription": "Ask Fable 5 for planning or review advice before complex Codex work",
+    "longDescription": "Fable Advisor gives Codex a narrowly scoped workflow for consulting Fable 5 through Claude Code in read-only planning mode. It keeps Codex in control of implementation and verification, requires explicit user invocation, and handles Fable model, prompt-passing, timeout, and credit failures transparently.",
+    "developerName": "onthebigtree",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://github.com/onthebigtree/codex-fable-advisor",
+    "defaultPrompt": [
+      "Consult Fable before executing this complex task.",
+      "Review this change with Fable as an advisor."
+    ]
+  }
+}
